@@ -1,0 +1,23 @@
+Project Hub licence
+
+Copyright (c) 2026 the maker of Project Hub. All rights reserved.
+
+Project Hub is free to use, but it is not open source.
+
+You may
+- install and use Project Hub on as many of your own devices as you like, at home and at work, at no cost;
+- share the link to Project Hub's official download page.
+
+Without written permission you may not
+- sell, rent or sublicense Project Hub itself, or publish copies of it somewhere else;
+- change Project Hub itself, or publish another program made from it;
+- take Project Hub apart to get at its source code, except where the law allows this whatever a licence says;
+- use Project Hub's name or icon for another product.
+
+Parts made by others
+Project Hub contains programs made by others. They keep their own licences, and nothing here limits the rights those
+licences give you. They are listed in THIRD-PARTY.txt, which is installed with the program.
+
+No warranty
+Project Hub is provided as it is, without any warranty. As far as the law allows, its maker is not
+liable for damage that comes from using it or from not being able to use it.

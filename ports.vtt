@@ -1,0 +1,7 @@
+WEBVTT
+
+00:00:00.250 --> 00:00:03.975
+Port already in use? Here you see which project holds it.
+
+00:00:04.425 --> 00:00:09.100
+The red button frees the port. No command line, and no restart.
